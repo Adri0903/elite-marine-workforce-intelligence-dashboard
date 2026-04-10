@@ -1,0 +1,95 @@
+emp_id,company,department,job_title,level,manager,hire_date,tenure_days,salary,market_salary,engagement,performance,years_since_promo,gender,status,exit_date
+EMP001,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Carlos Mendez,2018-11-21,2697,41115,44000,4.2,4.0,2.0,Male,Active,
+EMP002,Elite Marine A/C,Field Operations,HVAC Technician II,Technician II,Carlos Mendez,2019-05-15,2522,53905,54000,3.9,3.8,1.7,Female,Active,
+EMP003,Elite Marine A/C,Field Operations,Senior Technician,Senior,Carlos Mendez,2023-01-27,1169,67637,70000,4.8,4.2,0.9,Male,Active,
+EMP004,Elite Marine A/C,Field Operations,Lead Technician,Lead,Carlos Mendez,2022-08-17,1332,74336,76000,4.3,4.2,1.7,Male,Active,
+EMP005,Elite Marine A/C,Field Operations,HVAC Technician II,Technician II,Carlos Mendez,2022-11-01,1256,51034,54000,3.7,3.8,1.5,Male,Active,
+EMP006,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Carlos Mendez,2024-09-29,558,40995,44000,3.8,4.2,1.2,Female,Active,
+EMP007,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Maria Santos,2026-01-11,89,39008,44000,3.2,2.9,0.7,Male,Active,
+EMP008,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Maria Santos,2025-05-08,337,39720,44000,2.8,3.2,0.3,Male,Active,
+EMP009,Elite Marine A/C,Field Operations,HVAC Technician II,Technician II,Maria Santos,2025-04-07,368,46267,54000,2.5,3.1,6.4,Female,Active,
+EMP010,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Carlos Mendez,2023-03-17,1120,31830,44000,2.5,2.1,3.3,Male,Active,
+EMP011,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Carlos Mendez,2025-01-09,456,31954,44000,2.3,2.3,5.9,Male,Active,
+EMP012,Elite Marine A/C,Field Operations,HVAC Technician II,Technician II,Maria Santos,2023-07-17,998,45440,54000,2.0,2.9,3.3,Male,Active,
+EMP013,Elite Marine A/C,Service & Dispatch,Dispatcher,Admin,Maria Santos,2019-08-27,2418,38417,40000,3.8,4.7,1.9,Male,Active,
+EMP014,Elite Marine A/C,Service & Dispatch,Service Coordinator,Admin,Maria Santos,2024-11-30,496,43662,46000,3.6,3.5,3.2,Male,Active,
+EMP015,Elite Marine A/C,Service & Dispatch,Dispatcher,Admin,Maria Santos,2024-11-15,511,31585,40000,2.2,3.1,5.6,Male,Active,
+EMP016,Elite Marine A/C,Sales,Sales Representative,Sales,Rob Harrington,2023-01-22,1174,53250,58000,3.3,4.0,2.9,Male,Active,
+EMP017,Elite Marine A/C,Sales,Sales Manager,Manager,Rob Harrington,2021-11-07,1615,86999,90000,4.4,3.8,0.6,Female,Active,
+EMP018,Elite Marine A/C,Sales,Sales Representative,Sales,Rob Harrington,2024-05-12,698,42121,58000,2.2,2.5,6.2,Female,Active,
+EMP019,Elite Marine A/C,Admin & Finance,Office Manager,Admin,Rob Harrington,2023-11-03,889,51630,54000,4.1,4.9,1.1,Female,Active,
+EMP020,Elite Marine A/C,Admin & Finance,Bookkeeper,Admin,Rob Harrington,2022-07-26,1354,43638,48000,3.8,4.1,3.0,Male,Active,
+EMP021,Elite Marine A/C,Operations,Service Manager,Manager,Rob Harrington,2019-03-14,2584,90969,95000,4.8,4.1,1.1,Male,Active,
+EMP022,Elite Marine A/C,Operations,Warehouse Associate,Operations,Carlos Mendez,2025-05-23,322,35310,38000,3.8,3.3,0.1,Male,Active,
+EMP023,Elite Marine A/C,Operations,Inventory Coordinator,Operations,Carlos Mendez,2024-03-23,748,40417,44000,3.3,3.7,3.4,Female,Active,
+EMP024,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Carlos Mendez,2025-04-19,356,38405,44000,3.2,3.4,1.0,Male,Active,
+EMP025,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Maria Santos,2026-01-29,71,37248,44000,3.1,2.9,0.6,Male,Active,
+EMP026,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Carlos Mendez,2025-09-09,213,31499,44000,2.4,2.8,2.4,Male,Exited,2026-01-19
+EMP027,Elite Marine A/C,Field Operations,HVAC Technician II,Technician II,Carlos Mendez,2025-09-10,212,40838,54000,2.3,2.4,4.2,Female,Exited,2025-12-30
+EMP028,Elite Marine A/C,Field Operations,HVAC Technician I,Technician I,Maria Santos,2024-08-24,594,29550,44000,1.6,1.8,3.0,Female,Exited,2025-09-19
+EMP029,Elite Marine A/C,Service & Dispatch,Dispatcher,Admin,Maria Santos,2025-03-19,387,30402,40000,1.5,2.0,2.7,Female,Exited,2025-08-22
+EMP030,Elite Marine A/C,Sales,Sales Representative,Sales,Rob Harrington,2025-11-13,148,39567,58000,2.4,2.7,3.0,Female,Exited,2026-01-04
+EMP031,Elite Marine A/C,Operations,Warehouse Associate,Operations,Carlos Mendez,2024-09-04,583,28320,38000,2.2,2.0,3.7,Male,Exited,2026-01-16
+EMP032,Spot Zero Reverse Osmosis,Manufacturing,Lead Production Tech,Lead,James Wilkins,2020-09-08,2040,76603,78000,4.9,4.7,1.2,Female,Active,
+EMP033,Spot Zero Reverse Osmosis,Manufacturing,Senior Production Tech,Senior,James Wilkins,2019-11-09,2344,69071,72000,4.9,4.0,1.8,Female,Active,
+EMP034,Spot Zero Reverse Osmosis,Manufacturing,Production Technician II,Technician II,James Wilkins,2025-03-31,375,54799,58000,3.8,3.2,1.3,Male,Active,
+EMP035,Spot Zero Reverse Osmosis,Manufacturing,Production Technician II,Technician II,James Wilkins,2023-02-15,1150,51431,58000,3.7,3.9,2.6,Male,Active,
+EMP036,Spot Zero Reverse Osmosis,Manufacturing,Production Technician I,Technician I,James Wilkins,2025-06-27,287,43341,46000,3.2,3.6,0.7,Male,Active,
+EMP037,Spot Zero Reverse Osmosis,Manufacturing,Production Technician I,Technician I,James Wilkins,2025-10-20,172,40299,46000,2.9,4.0,0.3,Male,Active,
+EMP038,Spot Zero Reverse Osmosis,Manufacturing,Production Technician I,Technician I,James Wilkins,2025-08-01,252,40188,46000,3.9,3.5,0.8,Male,Active,
+EMP039,Spot Zero Reverse Osmosis,Manufacturing,Assembler,Operations,James Wilkins,2023-01-12,1184,34499,40000,3.4,3.8,1.7,Male,Active,
+EMP040,Spot Zero Reverse Osmosis,Manufacturing,Assembler,Operations,James Wilkins,2023-02-12,1153,30719,40000,2.9,2.0,6.2,Female,Active,
+EMP041,Spot Zero Reverse Osmosis,Manufacturing,Production Technician I,Technician I,James Wilkins,2023-01-31,1165,35870,46000,2.3,2.4,6.4,Male,Active,
+EMP042,Spot Zero Reverse Osmosis,Manufacturing,Production Technician II,Technician II,James Wilkins,2024-11-23,503,44375,58000,2.8,3.1,3.6,Female,Active,
+EMP043,Spot Zero Reverse Osmosis,Quality & Engineering,Quality Manager,Manager,Linda Owens,2023-09-22,931,99565,96000,4.5,4.0,1.7,Male,Active,
+EMP044,Spot Zero Reverse Osmosis,Quality & Engineering,Engineering Technician,Technical,Linda Owens,2020-01-29,2263,64244,64000,4.9,4.2,1.9,Male,Active,
+EMP045,Spot Zero Reverse Osmosis,Quality & Engineering,QC Inspector,Technical,Linda Owens,2022-10-04,1284,53108,56000,4.0,3.7,3.2,Male,Active,
+EMP046,Spot Zero Reverse Osmosis,Quality & Engineering,QC Inspector,Technical,Linda Owens,2023-12-20,842,44581,56000,2.8,3.1,5.5,Male,Active,
+EMP047,Spot Zero Reverse Osmosis,Quality & Engineering,Engineering Technician,Technical,Linda Owens,2024-12-25,471,56015,64000,3.6,3.7,2.4,Male,Active,
+EMP048,Spot Zero Reverse Osmosis,Sales & Customer,Sales Manager,Manager,Linda Owens,2020-12-04,1953,88468,92000,4.1,4.8,0.6,Male,Active,
+EMP049,Spot Zero Reverse Osmosis,Sales & Customer,Sales Representative,Sales,Linda Owens,2023-08-27,957,53288,58000,3.3,3.8,2.9,Male,Active,
+EMP050,Spot Zero Reverse Osmosis,Sales & Customer,Customer Service Rep,Admin,Linda Owens,2025-08-31,222,41621,44000,2.9,3.7,0.6,Female,Active,
+EMP051,Spot Zero Reverse Osmosis,Operations,Warehouse Lead,Lead,James Wilkins,2022-06-12,1398,58096,60000,4.4,4.3,2.1,Male,Active,
+EMP052,Spot Zero Reverse Osmosis,Operations,Warehouse Associate,Operations,James Wilkins,2025-04-22,353,35844,38000,2.8,3.3,0.9,Male,Active,
+EMP053,Spot Zero Reverse Osmosis,Operations,Shipping Coordinator,Operations,James Wilkins,2024-06-30,649,46067,48000,3.4,3.9,2.4,Male,Active,
+EMP054,Spot Zero Reverse Osmosis,Admin & Finance,Office Coordinator,Admin,Linda Owens,2022-12-25,1202,43611,46000,4.2,3.6,2.4,Male,Active,
+EMP055,Spot Zero Reverse Osmosis,Manufacturing,Production Technician I,Technician I,James Wilkins,2024-10-12,545,32455,46000,1.9,1.8,2.0,Male,Exited,2025-12-30
+EMP056,Spot Zero Reverse Osmosis,Manufacturing,Production Technician I,Technician I,James Wilkins,2025-04-12,363,33166,46000,2.2,2.3,2.3,Male,Exited,2025-09-20
+EMP057,Spot Zero Reverse Osmosis,Manufacturing,Assembler,Operations,James Wilkins,2025-01-11,454,27458,40000,1.9,2.2,3.9,Female,Exited,2025-08-27
+EMP058,Spot Zero Reverse Osmosis,Quality & Engineering,QC Inspector,Technical,Linda Owens,2024-12-15,481,38565,56000,2.4,2.4,2.5,Male,Exited,2025-09-17
+EMP059,Spot Zero Reverse Osmosis,Sales & Customer,Customer Service Rep,Admin,Linda Owens,2025-02-06,428,33773,44000,2.4,2.3,3.2,Male,Exited,2026-02-17
+EMP060,Spot Zero Reverse Osmosis,Operations,Warehouse Associate,Operations,James Wilkins,2024-06-04,675,27185,38000,1.9,1.9,4.7,Male,Exited,2024-07-15
+EMP061,Southern Marine Supply,Operations,Operations Manager,Manager,Sandra Flores,2020-05-28,2143,96529,98000,3.9,4.8,0.6,Male,Active,
+EMP062,Southern Marine Supply,Logistics & Warehouse,Inventory Manager,Manager,Tony Reeves,2022-09-05,1313,84930,84000,4.8,4.6,0.7,Female,Active,
+EMP063,Southern Marine Supply,Logistics & Warehouse,Warehouse Lead,Lead,Tony Reeves,2019-09-21,2393,55674,58000,4.7,4.7,1.1,Female,Active,
+EMP064,Southern Marine Supply,Logistics & Warehouse,Forklift Operator,Operations,Tony Reeves,2023-12-29,833,42320,44000,4.2,3.5,1.9,Female,Active,
+EMP065,Southern Marine Supply,Logistics & Warehouse,Logistics Coordinator,Operations,Tony Reeves,2023-12-11,851,47256,50000,4.1,3.3,2.9,Female,Active,
+EMP066,Southern Marine Supply,Logistics & Warehouse,Logistics Coordinator,Operations,Tony Reeves,2022-09-15,1303,46899,50000,3.7,3.6,1.8,Male,Active,
+EMP067,Southern Marine Supply,Logistics & Warehouse,Warehouse Associate,Operations,Tony Reeves,2026-01-13,87,35560,38000,3.9,3.9,0.4,Male,Active,
+EMP068,Southern Marine Supply,Logistics & Warehouse,Warehouse Associate,Operations,Tony Reeves,2025-09-26,196,32853,38000,3.6,3.6,0.4,Female,Active,
+EMP069,Southern Marine Supply,Logistics & Warehouse,Warehouse Associate,Operations,Tony Reeves,2023-07-30,985,29392,38000,2.7,2.1,3.3,Male,Active,
+EMP070,Southern Marine Supply,Logistics & Warehouse,Shipping Clerk,Admin,Tony Reeves,2023-04-21,1085,29899,40000,2.3,2.2,4.2,Female,Active,
+EMP071,Southern Marine Supply,Logistics & Warehouse,Receiving Clerk,Admin,Tony Reeves,2026-01-10,90,35858,40000,3.5,2.9,0.2,Female,Active,
+EMP072,Southern Marine Supply,Sales,Sales Manager,Manager,Sandra Flores,2023-10-25,898,96362,93000,4.6,4.2,0.7,Male,Active,
+EMP073,Southern Marine Supply,Sales,Outside Sales Rep,Sales,Sandra Flores,2018-11-28,2690,64496,64000,4.8,4.3,2.5,Male,Active,
+EMP074,Southern Marine Supply,Sales,Inside Sales Rep,Sales,Sandra Flores,2023-07-17,998,52052,54000,4.0,3.3,2.1,Male,Active,
+EMP075,Southern Marine Supply,Sales,Inside Sales Rep,Sales,Sandra Flores,2023-10-27,896,47094,54000,3.2,3.3,1.1,Female,Active,
+EMP076,Southern Marine Supply,Sales,Outside Sales Rep,Sales,Sandra Flores,2023-06-18,1027,58049,64000,3.9,3.5,3.4,Female,Active,
+EMP077,Southern Marine Supply,Sales,Inside Sales Rep,Sales,Sandra Flores,2023-02-03,1162,42642,54000,2.1,2.1,3.0,Female,Active,
+EMP078,Southern Marine Supply,Customer Service,Customer Service Lead,Lead,Sandra Flores,2018-08-25,2785,53264,54000,4.4,5.0,0.6,Male,Active,
+EMP079,Southern Marine Supply,Customer Service,Customer Service Rep,Admin,Sandra Flores,2023-02-11,1154,38717,42000,3.8,3.8,2.1,Female,Active,
+EMP080,Southern Marine Supply,Customer Service,Customer Service Rep,Admin,Sandra Flores,2024-12-30,466,33304,42000,1.9,2.5,6.3,Female,Active,
+EMP081,Southern Marine Supply,Purchasing & Supply,Supply Chain Manager,Manager,Tony Reeves,2023-03-18,1119,89735,91000,4.1,4.5,1.4,Male,Active,
+EMP082,Southern Marine Supply,Purchasing & Supply,Purchasing Agent,Technical,Tony Reeves,2022-03-18,1484,52131,56000,4.2,3.5,2.7,Female,Active,
+EMP083,Southern Marine Supply,Purchasing & Supply,Purchasing Agent,Technical,Tony Reeves,2025-04-30,345,45595,56000,2.6,3.1,6.2,Female,Active,
+EMP084,Southern Marine Supply,Admin & Finance,Office Manager,Admin,Sandra Flores,2021-11-27,1595,56661,56000,4.5,3.9,2.4,Male,Active,
+EMP085,Southern Marine Supply,Admin & Finance,Bookkeeper,Admin,Sandra Flores,2022-10-04,1284,43471,48000,3.6,3.8,3.5,Male,Active,
+EMP086,Southern Marine Supply,Logistics & Warehouse,Warehouse Associate,Operations,Tony Reeves,2024-08-20,598,27286,38000,2.5,2.2,4.5,Male,Exited,2024-10-19
+EMP087,Southern Marine Supply,Logistics & Warehouse,Warehouse Associate,Operations,Tony Reeves,2024-09-07,580,29028,38000,2.4,2.4,5.0,Female,Exited,2026-02-10
+EMP088,Southern Marine Supply,Logistics & Warehouse,Shipping Clerk,Admin,Tony Reeves,2025-09-04,218,27752,40000,2.3,2.8,3.4,Female,Exited,2025-11-09
+EMP089,Southern Marine Supply,Sales,Inside Sales Rep,Sales,Sandra Flores,2025-01-10,455,37985,54000,2.2,2.5,3.1,Male,Exited,2025-12-11
+EMP090,Southern Marine Supply,Sales,Inside Sales Rep,Sales,Sandra Flores,2024-08-13,605,39296,54000,2.0,2.7,3.7,Male,Exited,2024-11-24
+EMP091,Southern Marine Supply,Customer Service,Customer Service Rep,Admin,Sandra Flores,2024-10-14,543,31465,42000,1.5,2.0,3.9,Male,Exited,2024-11-20
+EMP092,Southern Marine Supply,Purchasing & Supply,Purchasing Agent,Technical,Tony Reeves,2025-01-28,437,40363,56000,1.9,2.7,3.2,Male,Exited,2025-09-08
+EMP093,Southern Marine Supply,Admin & Finance,Bookkeeper,Admin,Sandra Flores,2025-06-01,313,38114,48000,2.3,2.7,3.9,Male,Exited,2026-02-20
+EMP094,Southern Marine Supply,Logistics & Warehouse,Logistics Coordinator,Operations,Tony Reeves,2025-08-28,225,38632,50000,2.0,2.3,3.4,Male,Exited,2026-01-09
